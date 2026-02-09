@@ -20,7 +20,7 @@ except ImportError:
 # 教材基本資訊
 BOOK_TITLE = "日語N3完全攻略教材"
 BOOK_AUTHOR = "Claude"
-PDF_FILE = "nihongo-n3-textbook.pdf"
+PDF_FILE = "nihongo-claude.pdf"
 
 def read_markdown_file(file_path):
     """讀取 Markdown 文件"""

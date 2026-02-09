@@ -73,7 +73,7 @@ All three converters follow the same pattern:
    - EPUB: Use `ebooklib` to create EPUB with chapters, TOC, and CSS styling
    - MOBI: Generate EPUB first, then convert to MOBI via Calibre's `ebook-convert`
    - PDF: Use `weasyprint` to render HTML+CSS → PDF with page headers/footers
-4. **Output**: Generate `nihongo-n3-textbook.{epub,mobi,pdf}` in the textbook directory
+4. **Output**: Generate `nihongo-claude.{epub,mobi,pdf}` in the textbook directory
 
 ### Content Organization
 

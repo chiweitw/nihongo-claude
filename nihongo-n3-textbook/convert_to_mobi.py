@@ -22,8 +22,8 @@ except ImportError:
 BOOK_TITLE = "日語N3完全攻略教材"
 BOOK_AUTHOR = "Claude"
 BOOK_LANGUAGE = "zh-TW"
-EPUB_FILE = "nihongo-n3-textbook.epub"
-MOBI_FILE = "nihongo-n3-textbook.mobi"
+EPUB_FILE = "nihongo-claude.epub"
+MOBI_FILE = "nihongo-claude.mobi"
 
 def read_markdown_file(file_path):
     """讀取 Markdown 文件"""
@@ -91,7 +91,7 @@ def create_epub():
     book = epub.EpubBook()
 
     # 設置書籍元數據
-    book.set_identifier('nihongo-n3-textbook-001')
+    book.set_identifier('nihongo-claude-001')
     book.set_title(BOOK_TITLE)
     book.set_language(BOOK_LANGUAGE)
     book.add_author(BOOK_AUTHOR)

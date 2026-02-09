@@ -19,6 +19,7 @@ except ImportError:
 BOOK_TITLE = "日語N3完全攻略教材"
 BOOK_AUTHOR = "Claude"
 BOOK_LANGUAGE = "zh-TW"
+OUTPUT_FILE = "nihongo-claude.epub"
 
 def read_markdown_file(file_path):
     """讀取 Markdown 文件"""
@@ -49,7 +50,7 @@ def main():
     book = epub.EpubBook()
 
     # 設置書籍元數據
-    book.set_identifier('nihongo-n3-textbook-001')
+    book.set_identifier('nihongo-claude-001')
     book.set_title(BOOK_TITLE)
     book.set_language(BOOK_LANGUAGE)
     book.add_author(BOOK_AUTHOR)
@@ -199,21 +200,18 @@ def main():
     # 設置 spine（閱讀順序）
     book.spine = spine
 
-    # 輸出文件名
-    output_file = 'nihongo-n3-textbook.epub'
-
     # 寫入 EPUB 文件
-    print(f"\n生成 EPUB 文件：{output_file}")
-    epub.write_epub(output_file, book, {})
+    print(f"\n生成 EPUB 文件：{OUTPUT_FILE}")
+    epub.write_epub(OUTPUT_FILE, book, {})
 
-    print(f"\n✓ 成功！EPUB 文件已生成：{output_file}")
+    print(f"\n✓ 成功！EPUB 文件已生成：{OUTPUT_FILE}")
     print(f"\n你現在可以將此文件傳送到 Kindle 或其他電子書閱讀器。")
     print(f"\nKindle 使用方法：")
     print(f"1. 用 USB 連接 Kindle 到電腦")
-    print(f"2. 將 {output_file} 複製到 Kindle 的 documents 文件夾")
+    print(f"2. 將 {OUTPUT_FILE} 複製到 Kindle 的 documents 文件夾")
     print(f"3. 安全移除 Kindle，即可閱讀")
     print(f"\n或者：")
-    print(f"1. 發送 {output_file} 到你的 Kindle 郵箱")
+    print(f"1. 發送 {OUTPUT_FILE} 到你的 Kindle 郵箱")
     print(f"   (格式：username@kindle.com)")
 
 if __name__ == '__main__':
